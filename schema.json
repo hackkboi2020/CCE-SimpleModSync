@@ -860,6 +860,18 @@
       "version": "2026-12-23",
       "type": "config",
       "directory": ""
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hackkboi2020/CCE-SimpleModSync/main/mods/ccebridge-neoforge-1.4.0.jar",
+      "name": "ccebridge-neoforge",
+      "version": "1.4.0",
+      "type": "mod"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hackkboi2020/CCE-SimpleModSync/main/mods/ragdolladdon-neoforge-1.0.0.jar",
+      "name": "ragdolladdon-neoforge",
+      "version": "1.0.0",
+      "type": "mod"
     }
   ]
 }
