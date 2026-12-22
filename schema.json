@@ -1,0 +1,865 @@
+{
+  "sync_version": 3,
+  "sync": [
+    {
+      "url": "https://cdn.modrinth.com/data/Jrmoreqs/versions/ufIaRDFo/AdvancedBackups-neoforge-1.21-3.7.1.jar",
+      "name": "advanced-backups",
+      "version": "ufIaRDFo",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/gNPj0UDg/versions/keYknJ3X/sit-anywhere%21-2.3.5.jar",
+      "name": "sit-anywhere",
+      "version": "keYknJ3X",
+      "type": "mod"
+    },
+    {
+      "url": "https://mediafilez.forgecdn.net/files/7429/11/ftb-filter-system-neoforge-21.1.4.jar",
+      "name": "ftb-filter-system",
+      "version": "21.1.4",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/WPE5gRs9/versions/ndnETBEN/create-confectionery1.21.1_v1.1.3b.jar",
+      "name": "create-confectionery",
+      "version": "ndnETBEN",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/kcZ7kwxx/versions/emVIaw53/create_optical-0.4.2.jar",
+      "name": "create-optical",
+      "version": "emVIaw53",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/f3wjDYg6/versions/ANSLqvOI/create_blaze_burner_fuels-1.0.3-neoforge-1.21.1.jar",
+      "name": "create-blaze-burner-fuels",
+      "version": "ANSLqvOI",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/knrLSB8n/versions/3tduJc4Y/create_deep_dark-3.0.2-neoforge-1.21.1.jar",
+      "name": "create-deep-dark",
+      "version": "3tduJc4Y",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/9k1pAsfR/versions/FlSODr7U/create-integrated-farming-1.2.6.jar",
+      "name": "create-integrated-farming",
+      "version": "FlSODr7U",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/GmjmRQ0A/versions/D6mQaFRW/sliceanddice-4.3.4-neoforge.jar",
+      "name": "create-slice-and-dice",
+      "version": "D6mQaFRW",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/4HnO3el1/versions/lwDDGkVQ/createfood-neoforge-1.21.1-2.6.0.jar",
+      "name": "create-food",
+      "version": "lwDDGkVQ",
+      "type": "mod"
+    },
+    {
+      "url": "https://mediafilez.forgecdn.net/files/8333/129/VS-Sable-HoseConnectors-0.1.8-1.21.1.jar",
+      "name": "create-hose-connector",
+      "version": "0.1.8",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/uWrs8XlB/versions/zfExofVB/create_things_and_misc-4.1.1-neoforge-1.21.1.jar",
+      "name": "create-things-and-misc",
+      "version": "zfExofVB",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/1vXRfEHZ/versions/xSPt2JXH/create_mobile_packages-1.21.1-0.7.8.jar",
+      "name": "create-mobile-packages",
+      "version": "xSPt2JXH",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/FTeXqI9v/versions/IwtuwMZy/create-new-age-1.2.0%2Bneoforge-mc1.21.1.jar",
+      "name": "create-new-age",
+      "version": "IwtuwMZy",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/x3HZvrj6/versions/xO17G766/immersive_aircraft-neoforge-1.7.0%2B1.21.1.jar",
+      "name": "immersive-aircraft",
+      "version": "xO17G766",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/FPL7hXrE/supplementaries-neoforge-1.21.1-3.7.7.jar",
+      "name": "supplementaries",
+      "version": "FPL7hXrE",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/fUkofi3G/particlerain-4.0.5%2B1.21.1-neoforge.jar",
+      "name": "particle-rain",
+      "version": "fUkofi3G",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/UZiq3QVW/versions/2xMVbJcV/Northstar-0.6.6%2B1.21.1.jar",
+      "name": "northstar-redux",
+      "version": "2xMVbJcV",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/Mit4b2tJ/versions/IJ4dKEhW/create-northstar-aeronautics-bridge-2.0.0.jar",
+      "name": "northstar-aeronautics-compat",
+      "version": "IJ4dKEhW",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/jtmvUHXj/versions/dy9BbDEy/accessories-neoforge-1.1.0-beta.54%2B1.21.1.jar",
+      "name": "accessories-api",
+      "version": "dy9BbDEy",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/ySnjMzLg/versions/UB8bxpVn/accessories_compat_layer-neoforge-0.1.13%2B1.21.1.jar",
+      "name": "accessories-compat-layer",
+      "version": "UB8bxpVn",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/xeRVd78z/versions/ba9E4XOp/puddleflood-1.1.6%2B1.21.1-neoforge.jar",
+      "name": "puddles-and-floods",
+      "version": "ba9E4XOp",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/Aqlf1Shp/versions/C4eskNuR/forgified-fabric-api-0.116.15%2B2.3.6%2B1.21.1.jar",
+      "name": "forgified-fabric-api",
+      "version": "C4eskNuR",
+      "type": "mod"
+    },
+    {
+      "url": "https://mediafilez.forgecdn.net/files/8268/322/backslots-1.1.5.jar",
+      "name": "back-slots",
+      "version": "1.1.5",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/UudPRhU5/carryon-neoforge-1.21.1-2.2.8.jar",
+      "name": "carryon",
+      "version": "UudPRhU5",
+      "type": "mod"
+    },
+    {
+      "url": "https://mediafilez.forgecdn.net/files/5432/850/advanced-xray-neoforge-21.0.0.jar",
+      "name": "advanced-xray",
+      "version": "21.0.0",
+      "type": "mod"
+    },
+    {
+      "url": "https://mediafilez.forgecdn.net/files/7621/553/compactmachines-neoforge-7.0.81.jar",
+      "name": "compact-machines",
+      "version": "7.0.81",
+      "type": "mod"
+    },
+    {
+      "url": "https://mediafilez.forgecdn.net/files/7473/565/refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+      "name": "mrcrayfish-furniture-refurb",
+      "version": "1.0.22",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/IgftU6Mn/versions/SwSSfJQQ/coolrain-1.21.1-NeoForge-1.0.2.jar",
+      "name": "cool-rain",
+      "version": "SwSSfJQQ",
+      "type": "mod"
+    },
+    {
+      "url": "https://mediafilez.forgecdn.net/files/8249/93/createaeronauticscurios-neoforge-1.21.1-2.1.jar",
+      "name": "create-aeronautics-curious-compat",
+      "version": "2.1",
+      "type": "mod"
+    },
+    {
+      "url": "https://mediafilez.forgecdn.net/files/7530/361/framework-neoforge-1.21.1-0.13.11.jar",
+      "name": "framework",
+      "version": "0.13.11",
+      "type": "mod"
+    },
+    {
+      "url": "https://mediafilez.forgecdn.net/files/8317/865/ftb-chunks-neoforge-2101.1.20.jar",
+      "name": "ftb-chunks",
+      "version": "2101.1.20",
+      "type": "mod"
+    },
+    {
+      "url": "https://mediafilez.forgecdn.net/files/6695/679/ftb-jei-extras-21.1.7.jar",
+      "name": "ftb-jei-extras",
+      "version": "21.1.7",
+      "type": "mod"
+    },
+    {
+      "url": "https://mediafilez.forgecdn.net/files/8226/923/ftb-library-neoforge-2101.1.32.jar",
+      "name": "ftb-library",
+      "version": "2101.1.32",
+      "type": "mod"
+    },
+    {
+      "url": "https://mediafilez.forgecdn.net/files/8253/474/ftb-quests-neoforge-2101.1.27.jar",
+      "name": "ftb-quests",
+      "version": "2101.1.27",
+      "type": "mod"
+    },
+    {
+      "url": "https://mediafilez.forgecdn.net/files/7878/281/ftb-teams-neoforge-2101.1.10.jar",
+      "name": "ftb-teams",
+      "version": "2101.1.10",
+      "type": "mod"
+    },
+    {
+      "url": "https://mediafilez.forgecdn.net/files/8231/400/ftb-ultimine-neoforge-2101.1.15.jar",
+      "name": "ftb-ultimine",
+      "version": "2101.1.15",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/uEfK2CXF/versions/pTW8XhMJ/JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar",
+      "name": "jer",
+      "version": "pTW8XhMJ",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/ApkoHNO9/versions/hTnJ29I0/createpropulsion-1.1.4.jar",
+      "name": "create-propulsion",
+      "version": "hTnJ29I0",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+      "name": "YACL",
+      "version": "7TVdVtxF",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
+      "name": "modernfix",
+      "version": "bxqTIGhS",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/hB899VmG/versions/tjX0GpFW/exposure-neoforge-1.21.1-1.9.21.jar",
+      "name": "exposure",
+      "version": "tjX0GpFW",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/CXqSHlx2/versions/XZ2VmwVn/exposure-space-neoforge-1.5.0.jar",
+      "name": "exposure-space",
+      "version": "XZ2VmwVn",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/kFU5UCQz/versions/qYK3Z6z3/picturemode-neoforge-1.1.9%2B1.21.1.jar",
+      "name": "picture-mode",
+      "version": "qYK3Z6z3",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/KS6Hbu9Z/versions/ut1DIzoz/sound_physics_perfected-1.18.0%2B1.21.1-neoforge.jar",
+      "name": "sound-physics-perfected",
+      "version": "ut1DIzoz",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/7Ac6mXbf/appliedenergistics2-19.2.20.jar",
+      "name": "ae2",
+      "version": "7Ac6mXbf",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/YhmgMVyu/versions/K5X5qMwG/aether-1.21.1-1.5.10-neoforge.jar",
+      "name": "aether",
+      "version": "K5X5qMwG",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar",
+      "name": "appleskin",
+      "version": "uAKA6Laj",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
+      "name": "architectury-api",
+      "version": "xGfBrBzj",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/dJgL278E/athena-neoforge-1.21.1-4.0.6.jar",
+      "name": "athena-ctm",
+      "version": "dJgL278E",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar",
+      "name": "balm",
+      "version": "b9HO7oBA",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/VsM5EDoI/versions/mXKFxfXV/blueprint-1.21.1-8.2.5.jar",
+      "name": "blueprint",
+      "version": "mXKFxfXV",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/82njC4TT/versions/3cKL2M1m/cave_dweller-1.3b.jar",
+      "name": "cave-dweller-reevolved",
+      "version": "3cKL2M1m",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/gu7yAYhd/versions/8XEJbAee/cc-tweaked-1.21.1-forge-1.120.0.jar",
+      "name": "cc-tweaked",
+      "version": "8XEJbAee",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/BAscRYKm/versions/eqVowbGc/chipped-neoforge-1.21.1-4.0.2.jar",
+      "name": "chipped",
+      "version": "eqVowbGc",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/fALzjamp/versions/LuFhm4eU/Chunky-NeoForge-1.4.23.jar",
+      "name": "chunky",
+      "version": "LuFhm4eU",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/dQcfqGbl/versions/c10AZba0/cobweb-neoforge-1.21-1.4.0.jar",
+      "name": "cobweb",
+      "version": "c10AZba0",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/UT2M39wf/versions/zLlVJXf0/copycats-3.0.11%2Bmc.1.21.1-neoforge.jar",
+      "name": "copycats",
+      "version": "zLlVJXf0",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar",
+      "name": "create",
+      "version": "UjX6dr61",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/oWaK0Q19/versions/demX2roU/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "name": "create-aeronautics",
+      "version": "demX2roU",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/W1ZUfWdr/versions/HQOOL6Do/simulatedcoasters-0.1.6.jar",
+      "name": "create-coaster-simulated",
+      "version": "HQOOL6Do",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/9SyaPzp7/versions/DoI3PpXj/create_aquatic_ambitions-1.21.1-2.0.4.jar",
+      "name": "create-aquatic-ambitions",
+      "version": "DoI3PpXj",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/GWp4jCJj/versions/bOiDu0LS/createbigcannons-5.11.7%2Bmc.1.21.1.jar",
+      "name": "create-big-cannons",
+      "version": "bOiDu0LS",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/Vg5TIO6d/versions/nu0SRAzo/create_connected-1.3.4-mc1.21.1.jar",
+      "name": "create-connected",
+      "version": "nu0SRAzo",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/ZM3tt6p1/versions/yzsE99E2/createdieselgenerators-1.21.1-1.3.16.jar",
+      "name": "create-diesel-generators",
+      "version": "yzsE99E2",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/dzb1a5WV/versions/b0u9vk8C/CreateDragonsPlus-1.11.9.jar",
+      "name": "create-dragons-plus",
+      "version": "b0u9vk8C",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/JWGBpFUP/versions/L6VSDdC4/create-enchantment-industry-2.5.4b.jar",
+      "name": "create-enchantment-industry",
+      "version": "L6VSDdC4",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/wtW8g4TG/versions/eI9pk5JC/createendertransmission-2.1.1-1.21.1.jar",
+      "name": "create-ender-transmission",
+      "version": "eI9pk5JC",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/UbFnAd4l/versions/sCwiqLqq/create_jetpack-forge-5.2.1.jar",
+      "name": "create-jetpack",
+      "version": "sCwiqLqq",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/BLu2Yqfq/versions/AntNFNAx/create_radar-0.4.9.4-1.21.1.jar",
+      "name": "create-radars",
+      "version": "AntNFNAx",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/zvaHXgQz/versions/P1pdTwvn/create_trimmed.jar",
+      "name": "create-trimmed",
+      "version": "P1pdTwvn",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/H6bJ8Ju4/versions/csCe2v7f/create_tweaked_controllers-1.21.1-1.2.7.jar",
+      "name": "create-tweaked-controllers",
+      "version": "csCe2v7f",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/vUE54e5E/versions/wsQ3jCm7/createultimine-1.21.1-neoforge-1.4.0.jar",
+      "name": "create-ultimine",
+      "version": "wsQ3jCm7",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/hsjVajlP/createaddition-1.7.2.jar",
+      "name": "createaddition",
+      "version": "hsjVajlP",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/Z1K0Wxbf/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
+      "name": "creativecore",
+      "version": "Z1K0Wxbf",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/yohfFbgD/curios-neoforge-9.5.1%2B1.21.1.jar",
+      "name": "curios",
+      "version": "yohfFbgD",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/L25fOeGq/versions/taWvh6Ld/customizableelytra-neoforge-2.2.8%2B1.21.jar",
+      "name": "customizable-elytra",
+      "version": "taWvh6Ld",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/Kaov2qgi/versions/Z8Z2WZUm/easy-villagers-neoforge-1.21.1-1.1.49.jar",
+      "name": "easy-villagers",
+      "version": "Z8Z2WZUm",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/NCKpPR0Z/versions/ml3dpcRE/ecologics-1.21.1-2.3.6.jar",
+      "name": "ecologics",
+      "version": "ml3dpcRE",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/gxSiDoVF/versions/h1wflNQi/enderchests-neoforge-1.21.1-1.0.jar",
+      "name": "enderchests",
+      "version": "h1wflNQi",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "name": "entityculling",
+      "version": "pp9lpd91",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/eiktJyw1/versions/nyFPhGH6/everycomp-1.21-2.11.46-neoforge.jar",
+      "name": "every-compat",
+      "version": "nyFPhGH6",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
+      "name": "farmers-delight",
+      "version": "XTVZDOol",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
+      "name": "ferrite-core",
+      "version": "x7kQWVju",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/XeEZ3fK2/versions/ROfcbxxe/freecam-neoforge-1.3.0%2Bmc1.21.jar",
+      "name": "freecam",
+      "version": "ROfcbxxe",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/2w5wDdfQ/versions/qiGWgBad/Fusion%20Connected%20Blocks%20v1.1.0%20for%20Minecraft%201.20-26.2.zip",
+      "name": "fusion-connected-blocks",
+      "version": "qiGWgBad",
+      "type": "resourcepack"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/xuN3KzPl/versions/oYKivjVk/Fusion%20Connected%20Glass%20v1.0.1%20for%20Minecraft%201.20-1.21.8.zip",
+      "name": "fusion-connected-glass",
+      "version": "oYKivjVk",
+      "type": "resourcepack"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/OrZdS3zr/fusion-1.3.18-neoforge-mc1.21.1.jar",
+      "name": "fusion-connected-textures",
+      "version": "OrZdS3zr",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "name": "geckolib",
+      "version": "k7D9pAsm",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/Ck4E7v7R/versions/QeYKsstN/guideme-21.1.22.jar",
+      "name": "guideme",
+      "version": "QeYKsstN",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
+      "name": "immediatelyfast",
+      "version": "EJzmEPZV",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/TaSmHw8V/versions/crGElCJr/immersive_melodies-neoforge-0.8.6%2B1.21.1.jar",
+      "name": "immersive-melodies",
+      "version": "crGElCJr",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar",
+      "name": "jade",
+      "version": "eYz2YBGT",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/xuDOzCLy/versions/O3F6Dkle/JadeAddons-1.21.1-NeoForge-6.1.2.jar",
+      "name": "jade-addons-forge",
+      "version": "O3F6Dkle",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar",
+      "name": "jei",
+      "version": "Eynzc0hl",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar",
+      "name": "kotlin-for-forge",
+      "version": "9ZlVvei8",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar",
+      "name": "lambdynamiclights",
+      "version": "bOIG2u1l",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/RTWpcTBp/versions/TQtrilwF/mcwifipnp-1.9.0-1.21-neoforge.jar",
+      "name": "mcwifipnp",
+      "version": "TQtrilwF",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/JtfVx8PK/moonlight-neoforge-1.21.1-3.0.22.jar",
+      "name": "moonlight",
+      "version": "JtfVx8PK",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/JyytxgF6/versions/WoUrPFjT/multibeds-neoforge-1.21.1-1.0.jar",
+      "name": "multibeds",
+      "version": "WoUrPFjT",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/t5ONaov5/naturalist-1.0.2-neoforge-1.21.1.jar",
+      "name": "naturalist",
+      "version": "t5ONaov5",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/aXf2OSFU/versions/byiGSVuQ/ok_zoomer-neo-10.0.0-beta.15.jar",
+      "name": "ok-zoomer",
+      "version": "byiGSVuQ",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/wbdHEItB/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar",
+      "name": "owo-lib",
+      "version": "wbdHEItB",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/t5W7Jfwy/versions/nKHizsl6/Pehkui-3.8.3%2B1.21-neoforge.jar",
+      "name": "pehkui",
+      "version": "nKHizsl6",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/eWiBLJ9R/versions/jCkPHjmP/powergrid-mc1.21.1-0.6.2.jar",
+      "name": "power-grid",
+      "version": "jCkPHjmP",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/RNUSzf19/versions/iQWqNLQY/aeroengine_fuel_compat-0.0.2.jar",
+      "name": "aeroengine-fuel-compat",
+      "version": "iQWqNLQY",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/CRh10iJF/versions/eqi1VZul/AeroEngine-1.3.0.jar",
+      "name": "aeroengine",
+      "version": "eqi1VZul",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/I3mWDgfy/versions/7VQ9pGev/sable_player_ragdoll-1.21.1-0.8.1.jar",
+      "name": "sable-player-ragdoll",
+      "version": "7VQ9pGev",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/6awFMFjR/versions/ITBE1E6c/ragdoll_reactions-1.21.1-0.8.0.jar",
+      "name": "ragdoll-reactions",
+      "version": "ITBE1E6c",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/qnQsVE2z/versions/hMLnxKZx/Quark-4.1-480.jar",
+      "name": "quark",
+      "version": "hMLnxKZx",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/qeEEslrN/versions/GKlsdzEg/QuarkOddities-1.21.1.jar",
+      "name": "quark-oddities",
+      "version": "GKlsdzEg",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/zAIE84Ch/versions/INuI60Al/Quick%20Skin%20-%20NeoForge%20-%201.21.1-2.6.2.4.jar",
+      "name": "quick-skin",
+      "version": "INuI60Al",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar",
+      "name": "resourceful-lib",
+      "version": "x99nCLTm",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/sk9knFPE/versions/cQ4POTah/rhino-2101.2.7-build.85.jar",
+      "name": "rhino",
+      "version": "cQ4POTah",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/B3pb093D/versions/hZ6B2Z0x/ritchiesprojectilelib-2.1.2%2Bmc.1.21.1-neoforge.jar",
+      "name": "rpl",
+      "version": "hZ6B2Z0x",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/T9PomCSv/versions/1L6XJqnY/sable-neoforge-1.21.1-2.0.3.jar",
+      "name": "sable",
+      "version": "1L6XJqnY",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/oX7uP2kS/versions/qWurdalj/shetiphiancore-neoforge-1.21.1-1.1.jar",
+      "name": "shetiphiancore",
+      "version": "qWurdalj",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/iSkQCp6b/versions/t7zbSooi/simplehats-neoforge-1.21.1-0.4.1.jar",
+      "name": "simple-hats",
+      "version": "t7zbSooi",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/7XOIgnrf/sodium-neoforge-0.8.12-beta.2%2Bmc1.21.1.jar",
+      "name": "sodium",
+      "version": "7XOIgnrf",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/jZi8ogTA/versions/G8Lz8Txm/someassemblyrequired-5.2.8.jar",
+      "name": "some-assembly-required",
+      "version": "G8Lz8Txm",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/vhkbiwCN/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+      "name": "sophisticated-backpacks",
+      "version": "vhkbiwCN",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/s85zLEDe/versions/PWwbiDmx/sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar",
+      "name": "sophisticated-backpacks-create-integration",
+      "version": "PWwbiDmx",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/1LO8b7wj/sophisticatedcore-1.21.1-1.5.52.2544.jar",
+      "name": "sophisticated-core",
+      "version": "1LO8b7wj",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar",
+      "name": "spark",
+      "version": "v5qtqRQi",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/vsk0qTRw/versions/DAfDNSps/tinygates-1.21.1-5.0.2.jar",
+      "name": "tiny-gates",
+      "version": "DAfDNSps",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/ThvCqQMh/versions/WMiFY8q7/tinyredstone-1.21.1-6.1.6.jar",
+      "name": "tiny-redstone",
+      "version": "WMiFY8q7",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/XZNI4Cpy/versions/WQAMoIMC/toms_storage-1.21-2.4.2.jar",
+      "name": "toms-storage",
+      "version": "WQAMoIMC",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/zTOq9jEI/versions/MKKC2Uz0/torch-hit-neoforge-1.21-7.1.1.jar",
+      "name": "torch-hit",
+      "version": "MKKC2Uz0",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/vRYk0bv7/versions/HY8Ybozd/trashslot-neoforge-1.21.1-21.1.11.jar",
+      "name": "trashslot",
+      "version": "HY8Ybozd",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/c44xmpkF/versions/bORmByU7/darkness-1.2.1.jar",
+      "name": "true-darkness-biomes",
+      "version": "bORmByU7",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/9cz66Qto/versions/VejIXMDI/uncrafteverything-2.1.7%2B1.21.1-neoforge.jar",
+      "name": "uncraft-everything",
+      "version": "VejIXMDI",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/kYuIpRLv/versions/vdv4Zbt6/waveycapes-neoforge-1.10.2-mc1.21.1.jar",
+      "name": "wavey-capes",
+      "version": "vdv4Zbt6",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/rv1sovni/versions/3OhqHUED/woodworks-1.21.1-4.1.1.jar",
+      "name": "woodworks",
+      "version": "3OhqHUED",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/MVARlG2f/versions/K1ud4eOu/Zeta-1.1-41.jar",
+      "name": "zeta",
+      "version": "K1ud4eOu",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/SRjy4ICI/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
+      "name": "mezz-config",
+      "version": "SRjy4ICI",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
+      "name": "lithium",
+      "version": "DDUrRVCA",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/KuNKN7d2/versions/nJBE6tif/noisium-neoforge-2.3.0%2Bmc1.21-1.21.1.jar",
+      "name": "noisium",
+      "version": "nJBE6tif",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "name": "clumps",
+      "version": "jo7lDoK4",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/S2qthD5S/BadOptimizations-2.4.1-1.21.1.jar",
+      "name": "badoptimizations",
+      "version": "S2qthD5S",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/4WWQxlQP/versions/6N9hXiRa/servercore-neoforge-1.5.19%2B1.21.1.jar",
+      "name": "servercore",
+      "version": "6N9hXiRa",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/T238FZpQ/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
+      "name": "dynamic-fps",
+      "version": "T238FZpQ",
+      "type": "mod"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hackkboi2020/CCE-SimpleModSync/main/configs/cce-configs-2026-12-22.zip",
+      "name": "cce-configs",
+      "version": "2026-12-22",
+      "type": "config",
+      "directory": "config"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hackkboi2020/CCE-SimpleModSync/main/controls/cce-controls-2026-12-22.zip",
+      "name": "cce-controls",
+      "version": "2026-12-22",
+      "type": "config",
+      "directory": ""
+    }
+  ]
+}
