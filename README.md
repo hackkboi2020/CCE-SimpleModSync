@@ -5,8 +5,8 @@ Hosting repository for SimpleModSync content used by "The Complete Create Experi
 | File | Purpose | SimpleModSync entry |
 |---|---|---|
 | `schema.json` | Sync schema (139 mods, 2 resource packs, 2 config archives) | schema_file_url |
-| `configs/cce-configs-2026-12-22.zip` | `minecraft/config` files (extracted to `config/`) | type `config`, name `cce-configs`, version `2026-12-22`, directory `config` |
-| `controls/cce-controls-2026-12-22.zip` | `options.txt` keybinds/controls (extracted to instance game dir) | type `config`, name `cce-controls`, version `2026-12-22`, directory `` |
+| `configs/cce-configs-2026-12-23.zip` | `minecraft/config` files (extracted to `config/`) - fixed FTB Quests (266 quests) + perf configs | type `config`, name `cce-configs`, version `2026-12-23`, directory `config` |
+| `controls/cce-controls-2026-12-23.zip` | `options.txt` keybinds/controls (extracted to instance game dir) | type `config`, name `cce-controls`, version `2026-12-23`, directory `` |
 
 Raw schema URL: https://raw.githubusercontent.com/hackkboi2020/CCE-SimpleModSync/main/schema.json
 
