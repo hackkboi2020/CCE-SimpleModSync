@@ -862,15 +862,21 @@
       "directory": ""
     },
     {
-      "url": "https://raw.githubusercontent.com/hackkboi2020/CCE-SimpleModSync/main/mods/ccebridge-neoforge-1.5.0.jar",
+      "url": "https://raw.githubusercontent.com/hackkboi2020/CCE-SimpleModSync/main/mods/ccebridge-neoforge-1.6.0.jar",
       "name": "ccebridge-neoforge",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/v8CiJEHj/versions/JkY0yQGn/TheGreatOutdoors_1.21.1Neoforge_V1.6.jar",
       "name": "the-great-outdoors",
       "version": "JkY0yQGn",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/TObQ0HxZ/versions/euXLgkSB/mcef-neoforge-2.1.6-1.21.1.jar",
+      "name": "mcef",
+      "version": "euXLgkSB",
       "type": "mod"
     }
   ]
