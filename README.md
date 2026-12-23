@@ -4,16 +4,18 @@ Hosting repository for SimpleModSync content used by "The Complete Create Experi
 
 | File | Purpose | SimpleModSync entry |
 |---|---|---|
-| `schema.json` | Sync schema (141 mods incl. ccebridge-neoforge + The Great Outdoors, 2 resource packs, 2 config archives) | schema_file_url |
-| `mods/ccebridge-neoforge-1.5.0.jar` | CCE Bridge 1.5.0 (fixes + 26 cross-mod integration recipes + Refurbished QoL: grill burns while on, ceiling fans hurt in 3x3, stove heating glow, computer Chat app w/ notifications, Tic-Tac-Toe, Connect Four, Minesweeper, CCE Tube shared TV channels) | type `mod`, name `ccebridge-neoforge`, version `1.5.0` |
+| `schema.json` | Sync schema (142 mods incl. ccebridge-neoforge + mcef + The Great Outdoors, 2 resource packs, 2 config archives) | schema_file_url |
+| `mods/ccebridge-neoforge-1.6.0.jar` | CCE Bridge 1.6.0 (all 1.5.0 fixes/QoL + in-world web browser on Refurbished computer screens via MCEF, foldable Laptop, Wall/Ceiling Projector with beam, Printer + Printable Canvas, Router + Network Cable wiring, Paint app) | type `mod`, name `ccebridge-neoforge`, version `1.6.0` |
+| `mods/mcef-euXLgkSB.jar` | MCEF 2.1.6-1.21.1 (Chromium Embedded Framework wrapper; downloads its Chromium runtime on first launch) | type `mod`, name `mcef`, version `euXLgkSB` |
 | `mods/the-great-outdoors-JkY0yQGn.jar` | The Great Outdoors 1.6 (worldgen/ambience mod; needs GeckoLib) | type `mod`, name `the-great-outdoors`, version `JkY0yQGn` |
 | `configs/cce-configs-2026-12-23.zip` | `minecraft/config` files (extracted to `config/`) - fixed FTB Quests (266 quests) + perf configs | type `config`, name `cce-configs`, version `2026-12-23`, directory `config` |
 | `controls/cce-controls-2026-12-23.zip` | `options.txt` keybinds/controls (extracted to instance game dir) | type `config`, name `cce-controls`, version `2026-12-23`, directory `` |
 
 Raw schema URL: https://raw.githubusercontent.com/hackkboi2020/CCE-SimpleModSync/main/schema.json
 
-SimpleModSync downloads each mod to `mods/<name>-<version>.jar` (e.g. `ccebridge-neoforge-1.5.0.jar`).
-IMPORTANT when updating ccebridge: SimpleModSync does not delete the old jar, so delete `mods/ccebridge-neoforge-1.4.0.jar` before launching (two ccebridge jars = duplicate mod error).
+SimpleModSync downloads each mod to `mods/<name>-<version>.jar` (e.g. `ccebridge-neoforge-1.6.0.jar`, `mcef-euXLgkSB.jar`).
+IMPORTANT when updating ccebridge: SimpleModSync does not delete the old jar, so delete `mods/ccebridge-neoforge-1.5.0.jar` before launching (two ccebridge jars = duplicate mod error).
 
+MCEF 2.1.6-1.21.1 requires internet on first launch: it downloads its Chromium (JCEF) runtime into `mods/mcef-libraries/` before the game reaches the title screen.
 To publish updated configs: upload a new zip with a new version in the filename (e.g. `cce-configs-2026-12-30.zip`),
 update the matching `url`/`version` in `schema.json`, and replace `schema.json` here (and in the gist mirror).
