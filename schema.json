@@ -868,9 +868,9 @@
       "type": "mod"
     },
     {
-      "url": "https://raw.githubusercontent.com/hackkboi2020/CCE-SimpleModSync/main/mods/ragdolladdon-neoforge-1.0.0.jar",
-      "name": "ragdolladdon-neoforge",
-      "version": "1.0.0",
+      "url": "https://cdn.modrinth.com/data/v8CiJEHj/versions/JkY0yQGn/TheGreatOutdoors_1.21.1Neoforge_V1.6.jar",
+      "name": "the-great-outdoors",
+      "version": "JkY0yQGn",
       "type": "mod"
     }
   ]
