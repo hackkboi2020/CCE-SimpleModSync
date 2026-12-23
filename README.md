@@ -14,7 +14,7 @@ Hosting repository for SimpleModSync content used by "The Complete Create Experi
 Raw schema URL: https://raw.githubusercontent.com/hackkboi2020/CCE-SimpleModSync/main/schema.json
 
 SimpleModSync downloads each mod to `mods/<name>-<version>.jar` (e.g. `ccebridge-neoforge-1.6.0.jar`, `mcef-euXLgkSB.jar`).
-IMPORTANT when updating ccebridge: SimpleModSync does not delete the old jar, so delete `mods/ccebridge-neoforge-1.5.0.jar` before launching (two ccebridge jars = duplicate mod error).
+IMPORTANT when updating ccebridge: the schema `modify` rules (SimpleModSync built-in, type `remove`, timing `pre-sync`, path `mods`) automatically delete old `ccebridge-neoforge-*.jar` files (1.2.0 through 1.5.0) before syncing, so newer versions do not cause a duplicate-mod error. On SimpleModSync older than 1.4.2 (no `modify` support) delete `mods/ccebridge-neoforge-1.5.0.jar` manually.
 
 MCEF 2.1.6-1.21.1 requires internet on first launch: it downloads its Chromium (JCEF) runtime into `mods/mcef-libraries/` before the game reaches the title screen.
 To publish updated configs: upload a new zip with a new version in the filename (e.g. `cce-configs-2026-12-30.zip`),
