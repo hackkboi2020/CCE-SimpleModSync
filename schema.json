@@ -862,9 +862,9 @@
       "directory": ""
     },
     {
-      "url": "https://raw.githubusercontent.com/hackkboi2020/CCE-SimpleModSync/main/mods/ccebridge-neoforge-1.6.0.jar",
+      "url": "https://raw.githubusercontent.com/hackkboi2020/CCE-SimpleModSync/main/mods/ccebridge-neoforge-1.6.1.jar",
       "name": "ccebridge-neoforge",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "type": "mod"
     },
     {
@@ -910,6 +910,12 @@
       "when": "pre-sync",
       "path": "mods",
       "pattern": "ccebridge-neoforge-1\\.5\\.0\\.jar"
+    },
+    {
+      "type": "remove",
+      "when": "pre-sync",
+      "path": "mods",
+      "pattern": "ccebridge-neoforge-1\\.6\\.0\\.jar"
     }
   ]
 }
